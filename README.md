@@ -8,7 +8,7 @@ I'm a QA Engineer moving into Cloud and DevOps. This repo is my learning log fro
 |--------|--------|--------------|
 | [Linux Fundamentals](linux-fundamentals/) | ✅ Complete | Shells, permissions, redirection, plus OverTheWire Bandit levels 0–20 |
 | [Bash Battle Arena](bash-battle-arena/) | ✅ Complete | All 15 levels, including 3 boss battles |
-| [Bash Scripting](bash-scripting/) | 🚧 In progress | Automation scripts: calculator done, file operations next |
+| [Bash Scripting](bash-scripting/) | ✅ Complete | Four automation scripts: calculator, file operations, permission checker, timestamped backup |
 | Github, Docker, Kubernetes, AWS, CI/CD | 🔜 Up next | Planned |
 
 ## How this repo is organised
